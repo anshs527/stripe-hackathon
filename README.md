@@ -1,5 +1,7 @@
 # Stripe Fundraisers
 
+[![CI](https://github.com/anshs527/stripe-hackathon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anshs527/stripe-hackathon/actions/workflows/ci.yml)
+
 A test-mode hackathon app for merchant-funded percentage donations and customer round-ups. Built with Next.js, React, Prisma/SQLite, and Stripe Connect. Includes merchant settings, cause registration, checkout, webhook settlement, and impact reporting.
 
 ## Setup
